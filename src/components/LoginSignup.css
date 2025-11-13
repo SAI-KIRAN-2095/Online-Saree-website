@@ -1,0 +1,228 @@
+.containers{
+    display: flex;
+    flex-direction: column;
+    height: 550px;
+    width: 600px;
+    border-radius: 40px;
+    border: 2px solid black;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background:rgb(95, 93, 87);
+    background-size: cover;
+    color: rgb(240, 230, 230);
+    padding-bottom: 30px;
+}
+.s{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-color: #109fbfa4;
+}
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.text{
+    color: rgb(237, 233, 233);
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.underline{
+    width: 501px;
+    height: 6px;
+    background:rgb(120, 137, 185) ;
+    border-radius: 9px;
+}
+
+.inputs{
+    margin-top: 55px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.input{
+    display: flex;
+    align-items: center;
+    margin: auto;
+    width: 480px;
+    height: 50px;
+    background: rgb(246, 240, 240);
+    border-radius: 6px;
+}
+
+.input img{
+    margin: 0px 30px;
+}
+
+.input input{
+    height: 50px;
+    width: 400px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: black;
+    font-size: 19px ;
+}
+
+.forget-password{
+    padding-left: 60px;
+    margin-top: 10px;
+    color: #ffffff; 
+    font-size: 18px;
+}
+
+.forget-password spam{
+    color: #e9d9d9 ;
+    cursor: pointer;
+}
+
+.submit-container{
+    display: flex;
+    gap: 30px;
+    margin: 60px auto;
+}
+
+.submit{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 59px;
+    color: #fff;
+    background: #472b84;
+    border-radius: 50px;
+    font-size: 19px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 59px;
+    color: #fff;
+    background: #472b84;
+    border-radius: 50px;
+    font-size: 19px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.gray{
+    background: #e9d9d9;
+    color: #676767;
+}
+
+.mass{
+    display: block;
+    height: 600px;
+    margin-bottom: 70px;
+}
+.card{
+    border:  solid 2px black;
+    width: 250px;
+    padding: 10px;
+    background: rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 0 7px 22px rgb(11, 11, 10);
+    text-align: center;
+
+}
+.item{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: #fff;
+    border: 9px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+.topp{
+    background-color:#f7d9cb;
+   height: 60px;
+}
+
+.top{
+    font-size: .9em;
+    font-weight: 800;
+    letter-spacing: .2em;
+    display: flex;
+    justify-content: space-between;
+    color: brown;
+}
+.up{
+    font-size: small;
+    display: flex;
+    justify-content: space-evenly;
+    cursor: pointer;
+}
+.titlecard{
+    display: flex;
+    height: 150px;
+    width: 350px;
+    margin: 10px;
+    margin-left: 600px;
+}
+.searchin{
+        height: 90px;
+}
+.iconbar{
+    cursor: pointer;
+ 
+}
+.navbar{
+    font-size: 15px;
+    color: rgb(5, 5, 7);
+    background-color: #b4763b94;
+    font-weight: 200px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.bi{
+    color: rgb(30, 22, 22);
+}
+.google{
+    margin-left: 500px;
+    height: fit-content;
+    color: rgb(0, 0, 0);
+    font-family:'Courier New', Courier, monospace;
+}
+/* .sidebar{
+    position: fixed;
+    right : 0;
+    width: 60px;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    background: rgb(178, 152, 152);
+    transition: all 0.4s ease;
+}
+.sidebar:hover{
+    width: 150px;
+} */
+.amar{
+    height: 40px;
+    width: 30px;
+    border-radius: 50px;
+}
+.profile{
+    background-color: #f7d9cb;
+    color: black;
+    border-radius: 9px;
+}
+.icon{
+    margin-left: 6px;
+    height: 30px;
+    width: 80px;
+    border-radius: 3px;
+}
